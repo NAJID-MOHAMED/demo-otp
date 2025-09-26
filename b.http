@@ -1,0 +1,4 @@
+### GET request to example server
+POST https://localhost:8081/api/auth/register
+
+###
